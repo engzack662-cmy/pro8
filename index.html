@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixTech - Computer Repair</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-black text-blue-600">FixTech</h1>
+
+      <div class="hidden md:flex gap-7 font-semibold">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a href="#contact" class="bg-blue-600 text-white px-5 py-3 rounded-full">
+        Book Repair
+      </a>
+
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </nav>
+
+    <div id="mobileMenu" class="hidden md:hidden px-5 pb-4 space-y-3">
+      <a class="block" href="#home">Home</a>
+      <a class="block" href="#services">Services</a>
+      <a class="block" href="#about">About</a>
+      <a class="block" href="#pricing">Pricing</a>
+      <a class="block" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-slate-950 text-white py-24">
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <p class="text-blue-400 font-bold">WELCOME TO FIXTECH</p>
+
+        <h2 class="text-4xl md:text-6xl font-black mt-5 leading-tight">
+          Your Computer Deserves
+          <span class="text-blue-500">Expert Care.</span>
+        </h2>
+
+        <p class="text-slate-300 mt-6 leading-8">
+          Fast, affordable and dependable computer repair services.
+          We help get your devices working perfectly.
+        </p>
+
+        <div class="flex gap-4 mt-8 flex-wrap">
+          <a href="#contact" class="bg-blue-600 px-7 py-4 rounded-full font-bold">
+            Get Free Quote
+          </a>
+
+          <a href="#services" class="border border-white px-7 py-4 rounded-full">
+            Our Services
+          </a>
+        </div>
+
+        <div class="flex gap-10 mt-12">
+          <div>
+            <h3 class="text-2xl font-bold">500+</h3>
+            <p class="text-slate-400">Customers</p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold">5★</h3>
+            <p class="text-slate-400">Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-800 rounded-3xl p-10 text-center">
+        <div class="text-9xl">💻</div>
+        <h3 class="text-2xl font-bold mt-6">Computer Repair</h3>
+        <p class="text-blue-300 mt-3">Repair • Upgrade • Support</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 max-w-7xl mx-auto px-5">
+    <div class="text-center mb-12">
+      <p class="text-blue-600 font-bold">WHAT WE DO</p>
+      <h2 class="text-4xl font-black mt-3">Our Services</h2>
+      <p class="text-slate-500 mt-4">Professional computer repair solutions.</p>
+    </div>
+
+    <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-slate-50 py-20">
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+
+      <div class="bg-slate-900 text-white rounded-3xl p-12">
+        <div class="text-7xl">🛠️</div>
+        <h2 class="text-3xl font-bold mt-7">Why Choose FixTech?</h2>
+        <p class="text-slate-300 mt-5 leading-8">
+          We provide reliable computer services with clear communication
+          and affordable prices.
+        </p>
+      </div>
+
+      <div>
+        <p class="text-blue-600 font-bold">ABOUT US</p>
+        <h2 class="text-4xl font-black mt-3">Support You Can Trust.</h2>
+        <p class="text-slate-500 mt-5 leading-8">
+          FixTech helps customers solve computer problems through
+          professional repair and technical support.
+        </p>
+
+        <div class="mt-8 space-y-5">
+          <p>✓ Clear diagnosis</p>
+          <p>✓ Affordable prices</p>
+          <p>✓ Quality service</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-20 max-w-7xl mx-auto px-5">
+    <div class="text-center mb-12">
+      <p class="text-blue-600 font-bold">OUR PRICES</p>
+      <h2 class="text-4xl font-black mt-3">Service Plans</h2>
+    </div>
+
+    <div id="pricingGrid" class="grid md:grid-cols-3 gap-7"></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-slate-950 text-white py-20">
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12">
+
+      <div>
+        <p class="text-blue-400 font-bold">CONTACT US</p>
+        <h2 class="text-4xl font-black mt-4">
+          Let's Fix Your Computer.
+        </h2>
+
+        <p class="text-slate-400 mt-5 leading-8">
+          Contact our team and tell us about your computer problem.
+        </p>
+
+        <div class="mt-10 space-y-6">
+          <p>📞 +252 61 000 0000</p>
+          <p>✉️ hello@fixtech.example</p>
+          <p>📍 Mogadishu, Somalia</p>
+        </div>
+      </div>
+
+      <form id="contactForm" class="bg-white text-slate-900 rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Request a Repair</h3>
+
+        <input required name="name" placeholder="Your Name"
+          class="w-full border p-4 rounded-xl mt-6">
+
+        <input required type="email" name="email" placeholder="Email Address"
+          class="w-full border p-4 rounded-xl mt-4">
+
+        <select name="service" id="serviceSelect"
+          class="w-full border p-4 rounded-xl mt-4"></select>
+
+        <textarea required name="message" rows="4"
+          placeholder="Describe your problem..."
+          class="w-full border p-4 rounded-xl mt-4"></textarea>
+
+        <button class="w-full bg-blue-600 text-white p-4 rounded-full mt-5 font-bold">
+          Send Request
+        </button>
+
+        <p id="formMessage" class="hidden mt-4 text-green-700"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 text-center py-7 border-t border-slate-800">
+    <p>© <span id="year"></span> FixTech. All Rights Reserved.</p>
+  </footer>
+
+  <script src="ja.jsx"></script>
+</body>
+</html>
